@@ -1,60 +1,186 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Conheça o Studio Tattoo Switowsky, trabalhos autorais, portfólio de tatuagens e agendamento."
+    >
+
     <title>Studio Tattoo Switowsky</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <div class="background">
-        <header>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="#">WORKS</a></li>
-                    <li><a href="#">BLOG</a></li>
-                    <li><a href="#">SHOP</a></li>
-                    <li><a href="#">CONTACT US</a></li>
-                    <li><a href="#">+1 (234) 56-789</a></li>
-                </ul>
+    <!--==================== HEADER / HOME ====================-->
+    <header class="hero" id="home">
+        <nav class="navbar container" aria-label="Navegação principal">
+            <a href="#home" class="navbar-logo">
+                Switowsky
+            </a>
 
-            </nav>
-        </header>
-        <div class="conteudo">
-            <div class="content-right">
-                <h1 id="orange">Good Tatto is...</h1>
-                <p id="white">an Extension of the<br> Character and Your<br> State of Soul </p>
-                <p>
-                    <input type="button" name="button" id="button" value="MAKE AN APPOINTMENT">
+            <ul class="navbar-list">
+                <li>
+                    <a href="#works" class="navbar-link">Trabalhos</a>
+                </li>
+
+                <li>
+                    <a href="#blog" class="navbar-link">Blog</a>
+                </li>
+
+                <li>
+                    <a href="#shop" class="navbar-link">Loja</a>
+                </li>
+
+                <li>
+                    <a href="#contact" class="navbar-link">Contato</a>
+                </li>
+
+                <li>
+                    <a
+                        href="tel:+123456789"
+                        class="navbar-link navbar-phone"
+                        aria-label="Ligar para o Studio Tattoo Switowsky"
+                    >
+                        +1 (234) 56-789
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="hero-container container">
+            <div class="hero-content">
+                <p class="hero-subtitle">
+                    Uma boa tatuagem é...
                 </p>
+
+                <h1 class="hero-title">
+                    Uma extensão da sua personalidade e do seu estado de espírito
+                </h1>
+
+                <a href="#contact" class="hero-button">
+                    Agendar horário
+                </a>
             </div>
         </div>
-    </div>
-    <div class="row" id="works">
-        <div class="col-lg">
-            <div class="container-work">
-                <div class="picture"><img src="image/work-1.jpg" alt=""></div>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main>
+        <!--==================== WORKS ====================-->
+        <section class="works section" id="works">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">
+                        Portfólio
+                    </p>
+
+                    <h2 class="section-title">
+                        Trabalhos recentes
+                    </h2>
+
+                    <p class="section-description">
+                        Conheça alguns dos trabalhos desenvolvidos pelo Studio Tattoo Switowsky.
+                    </p>
+                </div>
+
+                <div class="works-grid">
+                    <article class="work-card">
+                        <a
+                            href="image/work-1.jpg"
+                            class="work-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Visualizar tatuagem artística em tamanho maior"
+                        >
+                            <img
+                                src="image/work-1.jpg"
+                                alt="Tatuagem artística realizada pelo Studio Tattoo Switowsky"
+                                class="work-image"
+                                loading="lazy"
+                            >
+                        </a>
+                    </article>
+
+                    <article class="work-card">
+                        <a
+                            href="image/work-2.jpg"
+                            class="work-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Visualizar segunda tatuagem em tamanho maior"
+                        >
+                            <img
+                                src="image/work-2.jpg"
+                                alt="Tatuagem em preto e cinza feita pelo Studio Tattoo Switowsky"
+                                class="work-image"
+                                loading="lazy"
+                            >
+                        </a>
+                    </article>
+
+                    <article class="work-card">
+                        <a
+                            href="image/work-3.jpg"
+                            class="work-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Visualizar terceira tatuagem em tamanho maior"
+                        >
+                            <img
+                                src="image/work-3.jpg"
+                                alt="Tatuagem personalizada criada pelo Studio Tattoo Switowsky"
+                                class="work-image"
+                                loading="lazy"
+                            >
+                        </a>
+                    </article>
+                </div>
             </div>
-        </div>
-        <div class="col-lg">
-            <div class="container-work">
-                <div class="picture"><img src="image/work-2.jpg" alt=""></div>
+        </section>
+
+        <!--==================== CONTACT ====================-->
+        <section class="contact section" id="contact">
+            <div class="contact-container container">
+                <div>
+                    <p class="section-subtitle">
+                        Entre em contato
+                    </p>
+
+                    <h2 class="section-title">
+                        Vamos criar sua próxima tatuagem?
+                    </h2>
+                </div>
+
+                <a href="tel:+123456789" class="contact-button">
+                    Falar com o estúdio
+                </a>
             </div>
-        </div>
-        <div class="col-lg">
-            <div class="container-work">
-                <div class="picture"><img src="image/work-3.jpg" alt=""></div>
-            </div>
-        </div>
-    </div>
-    <footer>
-        <div class="footer-copyright">
-            <p>&copy; Copyright Studio Tattoo Switowsky. Todos os Direitos Reservados.<br> Desenvolvido por
-                <a class=" linked " href="https://www.linkedin.com/in/wilhanmacarthur/ " target="_blank ">
-                    Wilhan Mac'Arthur</a></p>
+        </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+        <div class="footer-container container">
+            <p class="footer-copy">
+                &copy; 2026 Studio Tattoo Switowsky. Todos os direitos reservados.
+            </p>
+
+            <p class="footer-credit">
+                Desenvolvido por
+                <a
+                    href="https://www.linkedin.com/in/wilhanmacarthur/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="footer-link"
+                >
+                    Wilhan Mac'Arthur
+                </a>
+            </p>
         </div>
     </footer>
 </body>
