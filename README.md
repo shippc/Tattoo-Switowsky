@@ -2,7 +2,7 @@
 
 Landing Page desenvolvida para um estúdio de tatuagem, com foco em design moderno, responsividade e boas práticas de desenvolvimento front-end.
 
-![Preview do Tattoo Switowsky](assets/preview.png)
+![Preview do Tattoo Switowsky](image/preview.png)
 
 O projeto foi criado inicialmente durante meus estudos de HTML e CSS e posteriormente refatorado, recebendo melhorias de estrutura, semântica, acessibilidade, responsividade e organização do código.
 
