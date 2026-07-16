@@ -65,12 +65,26 @@ O projeto foi desenvolvido para oferecer uma excelente experiência em diferente
 ```text
 Tattoo-Switowsky/
 │
-├── assets/
-│   └── preview.png
-│
 ├── blog/
+│   ├── cuidados-pos-tatuagem.html
+│   ├── como-escolher-estilo-tatuagem.html
+│   └── preparacao-para-tatuagem.html
+│
 ├── css/
+│   └── style.css
+│
 ├── image/
+│   ├── preview.png
+│   ├── slide1.jpg
+│   ├── slide2.jpg
+│   ├── model.jpg
+│   ├── QE1Sly.jpg
+│   ├── work-1.jpg
+│   ├── work-2.jpg
+│   ├── work-3.jpg
+│   ├── work-4.jpg
+│   ├── work-5.jpg
+│   └── work-6.jpg
 │
 ├── index.html
 └── README.md
