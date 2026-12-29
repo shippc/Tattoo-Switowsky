@@ -279,6 +279,346 @@ textarea {
   background-color: var(--body-color);
 }
 
+/*=============== WORKS TOOLBAR ===============*/
+
+.works-toolbar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+
+  margin-bottom: 2rem;
+}
+
+/*=============== WORKS FILTERS ===============*/
+
+.works-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.works-filters[hidden],
+.work-card[hidden] {
+  display: none;
+}
+
+.work-filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+
+  border: 1px solid var(--border-color);
+  border-radius: 2rem;
+
+  background-color: transparent;
+  color: var(--text-color);
+
+  font-size: 0.875rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+/* Filtro selecionado */
+
+.work-filter[aria-pressed="true"] {
+  border-color: var(--primary-color);
+
+  background-color: var(--primary-color);
+  color: #151515;
+}
+
+/* Contagem de trabalhos */
+
+.works-status {
+  color: var(--text-color);
+
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+}
+
+/*=============== WORKS GRID ===============*/
+
+.works-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+/*=============== WORK CARD ===============*/
+
+.work-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  overflow: hidden;
+
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-card);
+
+  background-color: var(--container-color);
+
+  transition:
+    transform var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+/*=============== WORK IMAGE LINK ===============*/
+
+.work-link {
+  position: relative;
+
+  display: block;
+  overflow: hidden;
+
+  aspect-ratio: 4 / 5;
+
+  background-color: #25252b;
+}
+
+/*=============== WORK IMAGE ===============*/
+
+.work-image {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition:
+    transform var(--transition-image),
+    filter var(--transition-image);
+}
+
+/*=============== WORK ZOOM ===============*/
+
+.work-zoom {
+  position: absolute;
+  right: 0.85rem;
+  bottom: 0.85rem;
+
+  display: grid;
+  place-items: center;
+
+  width: 2.5rem;
+  height: 2.5rem;
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+
+  background-color: rgba(20, 20, 24, 0.8);
+  color: var(--title-color);
+
+  font-size: 1.5rem;
+  line-height: 1;
+
+  pointer-events: none;
+
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+/*=============== WORK CONTENT ===============*/
+
+.work-content {
+  display: grid;
+  align-content: start;
+  gap: 0.35rem;
+
+  flex: 1;
+
+  padding: 1.25rem;
+}
+
+/*=============== WORK STYLE ===============*/
+
+.work-style {
+  color: var(--primary-color);
+
+  font-size: 0.75rem;
+  font-weight: 700;
+
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/*=============== WORK TITLE ===============*/
+
+.work-title {
+  color: var(--title-color);
+
+  font-size: clamp(1.4rem, 3vw, 1.8rem);
+  font-weight: 700;
+  line-height: 1.2;
+
+  overflow-wrap: anywhere;
+}
+
+/*=============== WORK LOCATION ===============*/
+
+.work-location {
+  color: var(--text-color);
+
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/*=============== WORKS DIALOG ===============*/
+
+/* Bloqueia a rolagem da página durante a ampliação */
+
+body.works-dialog-open {
+  overflow: hidden;
+}
+
+/* Janela de ampliação */
+
+.works-dialog {
+  position: fixed;
+  inset: 0;
+
+  width: min(calc(100% - 2rem), 54rem);
+  max-width: none;
+
+  max-height: 90vh;
+  max-height: 90dvh;
+
+  margin: auto;
+  padding: 0;
+
+  overflow: auto;
+  overscroll-behavior: contain;
+
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-card);
+
+  background-color: var(--container-color);
+  color: var(--title-color);
+}
+
+/* Fundo escurecido */
+
+.works-dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.82);
+}
+
+/*=============== WORKS ACCESSIBILITY ===============*/
+
+.works :focus-visible {
+  outline: 2px solid var(--primary-color-alt);
+  outline-offset: 4px;
+}
+
+.work-link:focus-visible {
+  outline-offset: -3px;
+}
+
+/*=============== DIALOG IMAGE ===============*/
+
+.works-dialog-image {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  max-height: 55vh;
+
+  object-fit: contain;
+  object-position: center;
+
+  background-color: #111111;
+}
+
+/*=============== DIALOG CONTENT ===============*/
+
+.works-dialog-content {
+  display: grid;
+  align-content: center;
+  gap: 0.5rem;
+
+  padding: 1.25rem;
+}
+
+/*=============== DIALOG CLOSE ===============*/
+
+.works-dialog-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 1;
+}
+
+/*=============== DIALOG BUTTONS ===============*/
+
+.works-dialog-close,
+.works-dialog-prev,
+.works-dialog-next {
+  display: grid;
+  place-items: center;
+
+  width: 44px;
+  height: 44px;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+
+  background-color: var(--body-color);
+  color: var(--title-color);
+
+  font-size: 1.25rem;
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+/*=============== DIALOG CONTROLS ===============*/
+
+.works-dialog-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  margin-top: 1rem;
+}
+
+/* Contagem das imagens */
+
+.works-dialog-count {
+  color: var(--text-color);
+
+  font-size: 0.875rem;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+/* Botões desabilitados */
+
+.works-dialog button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
 /*=============== FILTROS ===============*/
 
 .works-toolbar {
@@ -1020,16 +1360,15 @@ body.works-dialog-open {
 @media (min-width: 38rem) {
   /* Works */
 
+  .works-toolbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
   .works-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.5rem;
-  }
-
-  .works-toolbar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
   }
 
   /* Loja */
@@ -1074,7 +1413,11 @@ body.works-dialog-open {
 
   .works-dialog[open] {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(14rem, 0.7fr);
+
+    grid-template-columns:
+      minmax(0, 1.3fr)
+      minmax(0, 0.7fr);
+
     align-items: center;
   }
 
@@ -1085,6 +1428,10 @@ body.works-dialog-open {
 
   .works-dialog-content {
     padding: 1.75rem;
+  }
+
+  .work-content {
+    padding: 1.5rem;
   }
 
   /* Blog */
@@ -1180,6 +1527,7 @@ body.works-dialog-open {
 
   .works-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
   }
 
   /* Loja */
@@ -1233,6 +1581,52 @@ body.works-dialog-open {
 
   .work-link:hover .work-image {
     transform: scale(1.04);
+  }
+
+  /* Cards */
+
+  .work-card:hover {
+    transform: translateY(-5px);
+
+    border-color: rgba(243, 156, 18, 0.5);
+    box-shadow: var(--shadow-card);
+  }
+
+  /* Imagens */
+
+  .work-link:hover .work-image {
+    transform: scale(1.05);
+    filter: brightness(1.06);
+  }
+
+  /* Ícone de ampliação */
+
+  .work-link:hover .work-zoom {
+    border-color: var(--primary-color);
+
+    background-color: var(--primary-color);
+    color: #151515;
+  }
+
+  /* Filtros */
+
+  .work-filter:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+  }
+
+  .work-filter[aria-pressed="true"]:hover {
+    background-color: var(--primary-color-alt);
+    color: #151515;
+  }
+
+  /* Botões do modal */
+
+  .works-dialog button:not(:disabled):hover {
+    border-color: var(--primary-color);
+
+    background-color: var(--primary-color);
+    color: #151515;
   }
 
   /* Blog */
@@ -1319,7 +1713,12 @@ body.works-dialog-open {
     transition-duration: 0.01ms !important;
   }
 
+  .work-card:hover,
   .work-link:hover .work-image,
+  .work-image,
+  .work-zoom,
+  .work-filter,
+  .works-dialog button,
   .blog-card:hover,
   .blog-card:hover .blog-image,
   .product-card:hover,

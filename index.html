@@ -66,13 +66,13 @@
         <div class="container">
           <!-- Cabeçalho -->
           <div class="section-header">
-            <p class="section-subtitle">Galeria</p>
+            <p class="section-subtitle">Portfólio</p>
 
-            <h2 class="section-title" id="works-title">Estilos de tatuagem</h2>
+            <h2 class="section-title" id="works-title">Galeria de tatuagens</h2>
 
             <p class="section-description">
-              Explore referências de estilos e composições em diferentes regiões
-              do corpo.
+              Explore composições japonesas, detalhes ornamentais e registros de
+              sessões de tatuagem.
             </p>
           </div>
 
@@ -81,7 +81,7 @@
             <div
               class="works-filters"
               role="group"
-              aria-label="Filtrar por estilo"
+              aria-label="Filtrar galeria por categoria"
               hidden
             >
               <button
@@ -96,10 +96,10 @@
               <button
                 class="work-filter"
                 type="button"
-                data-filter="black-grey"
+                data-filter="japones"
                 aria-pressed="false"
               >
-                Black &amp; Grey
+                Japonês
               </button>
 
               <button
@@ -119,105 +119,147 @@
               >
                 Fine Line
               </button>
+
+              <button
+                class="work-filter"
+                type="button"
+                data-filter="sessao"
+                aria-pressed="false"
+              >
+                Sessões
+              </button>
             </div>
 
-            <p class="works-status" aria-live="polite">6 referências</p>
+            <p class="works-status" aria-live="polite" aria-atomic="true">
+              6 referências
+            </p>
           </div>
 
           <!-- Galeria -->
           <div class="works-grid">
             <!-- Trabalho 01 -->
-            <article class="work-card" data-style="black-grey">
+            <article class="work-card" data-style="japones">
               <a
-                href="image/works/carpa-panturrilha.jpg"
                 class="work-link"
+                href="image/works/work-1.jpg"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Ampliar referência Carpa japonesa"
+                aria-label="Ampliar Flores e figuras japonesas"
               >
                 <img
-                  src="image/works/carpa-panturrilha.jpg"
-                  alt="Tatuagem de carpa japonesa na panturrilha"
                   class="work-image"
+                  src="image/works/work-1.jpg"
+                  alt="Dois antebraços com tatuagens japonesas coloridas, flores e figuras"
                   loading="lazy"
+                  decoding="async"
                 />
 
                 <span class="work-zoom" aria-hidden="true">+</span>
               </a>
 
               <div class="work-content">
-                <p class="work-style">Black &amp; Grey</p>
-                <h3 class="work-title">Carpa japonesa</h3>
-                <p class="work-location">Panturrilha</p>
+                <p class="work-style">Japonês</p>
+                <h3 class="work-title">Flores e figuras japonesas</h3>
+                <p class="work-location">Antebraços</p>
               </div>
             </article>
 
             <!-- Trabalho 02 -->
-            <article class="work-card" data-style="ornamental">
+            <article class="work-card" data-style="sessao">
               <a
-                href="image/works/sol-costas.jpg"
                 class="work-link"
+                href="image/works/work-2.jpg"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Ampliar referência Sol ornamental"
+                aria-label="Ampliar Sessão de tatuagem"
               >
                 <img
-                  src="image/works/sol-costas.jpg"
-                  alt="Tatuagem de sol ornamental no ombro"
                   class="work-image"
+                  src="image/works/work-2.jpg"
+                  alt="Tatuador aplicando um desenho com detalhes coloridos durante uma sessão"
                   loading="lazy"
+                  decoding="async"
                 />
 
                 <span class="work-zoom" aria-hidden="true">+</span>
               </a>
 
               <div class="work-content">
-                <p class="work-style">Ornamental</p>
-                <h3 class="work-title">Sol ornamental</h3>
-                <p class="work-location">Ombro</p>
+                <p class="work-style">Sessão</p>
+                <h3 class="work-title">Sessão de tatuagem</h3>
+                <p class="work-location">Processo de criação</p>
               </div>
             </article>
 
             <!-- Trabalho 03 -->
-            <article class="work-card" data-style="fine-line">
+            <article class="work-card" data-style="japones">
               <a
-                href="image/works/botanica-mao.jpg"
                 class="work-link"
+                href="image/works/work-3.jpg"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Ampliar referência Botânica"
+                aria-label="Ampliar Composição japonesa"
               >
                 <img
-                  src="image/works/botanica-mao.jpg"
-                  alt="Tatuagem botânica de traços finos na mão"
                   class="work-image"
+                  src="image/works/work-3.jpg"
+                  alt="Braço com composição japonesa colorida e flores sobre fundo escuro"
                   loading="lazy"
+                  decoding="async"
                 />
 
                 <span class="work-zoom" aria-hidden="true">+</span>
               </a>
 
               <div class="work-content">
-                <p class="work-style">Fine Line</p>
-                <h3 class="work-title">Botânica</h3>
-                <p class="work-location">Mão</p>
+                <p class="work-style">Japonês</p>
+                <h3 class="work-title">Composição japonesa</h3>
+                <p class="work-location">Braço</p>
               </div>
             </article>
 
             <!-- Trabalho 04 -->
-            <article class="work-card" data-style="fine-line">
+            <article class="work-card" data-style="japones">
               <a
-                href="image/works/ondas-tornozelo.jpg"
                 class="work-link"
+                href="image/works/work-4.jpg"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Ampliar referência Ondas"
+                aria-label="Ampliar Máscara Hannya"
               >
                 <img
-                  src="image/works/ondas-tornozelo.jpg"
-                  alt="Tatuagem de ondas e lua no tornozelo"
                   class="work-image"
+                  src="image/works/work-4.jpg"
+                  alt="Tatuagem japonesa no braço com máscara vermelha, ondas e folhas"
                   loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="work-zoom" aria-hidden="true">+</span>
+              </a>
+
+              <div class="work-content">
+                <p class="work-style">Japonês</p>
+                <h3 class="work-title">Máscara Hannya</h3>
+                <p class="work-location">Braço</p>
+              </div>
+            </article>
+
+            <!-- Trabalho 05 -->
+            <article class="work-card" data-style="fine-line">
+              <a
+                class="work-link"
+                href="image/works/work-5.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ampliar Sol de traços finos"
+              >
+                <img
+                  class="work-image"
+                  src="image/works/work-5.jpg"
+                  alt="Desenho de um sol com rosto e raios de traços finos no braço durante a sessão"
+                  loading="lazy"
+                  decoding="async"
                 />
 
                 <span class="work-zoom" aria-hidden="true">+</span>
@@ -225,25 +267,26 @@
 
               <div class="work-content">
                 <p class="work-style">Fine Line</p>
-                <h3 class="work-title">Ondas e lua</h3>
-                <p class="work-location">Tornozelo</p>
+                <h3 class="work-title">Sol de traços finos</h3>
+                <p class="work-location">Braço</p>
               </div>
             </article>
 
-            <!-- Trabalho 05 -->
+            <!-- Trabalho 06 -->
             <article class="work-card" data-style="ornamental">
               <a
-                href="image/works/geometria-nuca.jpg"
                 class="work-link"
+                href="image/works/work-6.jpg"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Ampliar referência Geometria"
+                aria-label="Ampliar Caveira ornamental"
               >
                 <img
-                  src="image/works/geometria-nuca.jpg"
-                  alt="Tatuagem geométrica ornamental na nuca"
                   class="work-image"
+                  src="image/works/work-6.jpg"
+                  alt="Tatuagem de caveira ornamental em preto no antebraço"
                   loading="lazy"
+                  decoding="async"
                 />
 
                 <span class="work-zoom" aria-hidden="true">+</span>
@@ -251,40 +294,14 @@
 
               <div class="work-content">
                 <p class="work-style">Ornamental</p>
-                <h3 class="work-title">Geometria</h3>
-                <p class="work-location">Nuca</p>
-              </div>
-            </article>
-
-            <!-- Trabalho 06 -->
-            <article class="work-card" data-style="black-grey">
-              <a
-                href="image/works/corvo-braco.jpg"
-                class="work-link"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ampliar referência Corvo"
-              >
-                <img
-                  src="image/works/corvo-braco.jpg"
-                  alt="Tatuagem de corvo em preto e cinza no braço"
-                  class="work-image"
-                  loading="lazy"
-                />
-
-                <span class="work-zoom" aria-hidden="true">+</span>
-              </a>
-
-              <div class="work-content">
-                <p class="work-style">Black &amp; Grey</p>
-                <h3 class="work-title">Corvo</h3>
-                <p class="work-location">Braço</p>
+                <h3 class="work-title">Caveira ornamental</h3>
+                <p class="work-location">Antebraço</p>
               </div>
             </article>
           </div>
         </div>
 
-        <!-- Janela de ampliação -->
+        <!-- Modal de ampliação -->
         <dialog class="works-dialog" aria-labelledby="works-dialog-title">
           <button
             class="works-dialog-close"
@@ -297,11 +314,11 @@
           <img class="works-dialog-image" alt="" />
 
           <div class="works-dialog-content">
-            <p class="work-style works-dialog-style"></p>
+            <p class="work-style" id="works-dialog-style"></p>
 
             <h3 class="work-title" id="works-dialog-title"></h3>
 
-            <p class="work-location works-dialog-location"></p>
+            <p class="work-location" id="works-dialog-location"></p>
 
             <div class="works-dialog-controls">
               <button
