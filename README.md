@@ -1,70 +1,125 @@
-# Studio Tattoo Switowsky
+# 🎨 Tattoo Switowsky
 
-Site estático mobile-first para apresentar um estúdio de tatuagem, explorar referências e iniciar uma conversa de agendamento. Feito com HTML, CSS e JavaScript, sem dependências de execução no navegador.
+Landing Page desenvolvida para um estúdio de tatuagem, com foco em design moderno, responsividade e boas práticas de desenvolvimento front-end.
 
-## Abrir o projeto
+![Preview do Tattoo Switowsky](image/preview.png)
 
-Abra `index.html` no navegador para uma visualização rápida. Para testar em um servidor local, instale o Node.js 18 ou superior e execute na pasta do projeto.
+O projeto foi criado inicialmente durante meus estudos de HTML e CSS e posteriormente refatorado, recebendo melhorias de estrutura, semântica, acessibilidade, responsividade e organização do código.
 
-```bash
-npm start
-```
+---
 
-Acesse `http://127.0.0.1:3000`. A porta pode ser alterada pela variável de ambiente `PORT`.
+## 🌐 Demonstração
 
-A pasta `dist/` incluída no pacote contém a versão estática pronta para publicação. Depois de personalizar o projeto, gere essa pasta novamente com `npm run build`.
+🔗 **Acesse o projeto:**
 
-## Personalizar para um cliente
+https://studioswitowsky-shippc.netlify.app/
 
-Edite `assets/js/studio-config.js`.
+---
 
-- `name` define o nome exibido do estúdio.
-- `whatsappNumber` recebe o número real com DDI e DDD, somente dígitos. Deixe vazio enquanto não houver um contato confirmado.
-- `instagramUrl` aceita o endereço HTTPS do perfil no Instagram. Quando vazio, o link não aparece.
-- `city` é opcional e aparece no rodapé quando preenchido.
+## 🚀 Gostou deste projeto?
 
-Com o número configurado, o botão flutuante abre uma conversa no WhatsApp. O formulário monta um resumo que o visitante pode revisar e enviar. Sem número, o formulário informa a configuração pendente e permite copiar o resumo. Nenhum horário é reservado automaticamente.
+Este website foi desenvolvido por mim como parte do meu portfólio de desenvolvimento front-end.
 
-Para trocar o conteúdo visual, substitua as imagens em `assets/images/` e ajuste textos alternativos, títulos, descrições e estilos dos cartões em `index.html`. Cada cartão usa `data-style`, `data-title`, `data-description` e `data-style-label` para a ampliação. Ao criar um estilo novo, atualize também os filtros e as opções do formulário. Preserve as versões pequenas e grandes das imagens ou ajuste os caminhos e o `srcset`.
+Se você procura um **site profissional**, **landing page**, **portfólio**, **website institucional** ou uma solução personalizada para o seu negócio, conheça meu trabalho na **Wilith Agency**.
 
-As imagens incluídas são conceituais, geradas por IA. Substitua-as por fotografias reais autorizadas quando apresentar trabalhos ou o espaço de um cliente. O site identifica a galeria como referência visual.
+🌐 **Portfólio Profissional**
 
-A paleta, a tipografia, os espaçamentos e os limites de largura estão nas variáveis de `assets/css/styles.css`. Atualize também o título e a descrição de cada página HTML ao mudar a marca. As fontes locais incluem suas licenças em `assets/fonts/`.
+https://wilithagency.netlify.app/
 
-## Recursos
+---
 
-- Layout mobile-first com navegação adaptável, imagens responsivas e fontes locais.
-- Galeria com filtros, ampliação e navegação por teclado.
-- Formulário de preparação do agendamento, cópia do resumo e integração com WhatsApp.
-- Três guias de leitura e perguntas frequentes expansíveis.
-- HTML semântico, foco visível, respeito à preferência de movimento reduzido e links acessíveis.
-- Padrões de navegação, variáveis CSS e atualização da rolagem adaptados da base da Wilith Agency.
+## ✨ Funcionalidades
 
-O projeto não inclui servidor de reservas, pagamentos ou cadastro de clientes. O formulário prepara a mensagem no navegador e não armazena os dados. O número configurado fica público no site.
+- 🖥️ Página inicial (Hero)
+- 🎨 Portfólio de tatuagens
+- 📝 Blog com artigos
+- 🛍️ Loja de produtos
+- 📞 Área de contato
+- 📱 Layout totalmente responsivo
+- 🎯 Navegação suave entre seções
+- ♿ Estrutura HTML semântica
+- 🔍 SEO básico
 
-## Testar e publicar
+---
 
-```bash
-npm test
-npm run build
-```
+## 🚀 Tecnologias
 
-Os testes verificam a montagem da mensagem, os números, os links e os arquivos locais. A compilação copia os arquivos públicos para `dist/`.
+- HTML5
+- CSS3
 
-No Netlify, conecte o repositório e use a configuração de `netlify.toml`. O comando executa os testes e gera `dist/` para publicação. Para publicação manual, execute a compilação e envie o conteúdo de `dist/` à hospedagem. Depois de editar a configuração ou os arquivos, gere a pasta novamente.
+---
 
-Os cabeçalhos de segurança em `_headers` são aplicados pelo Netlify. Em outra hospedagem, configure os cabeçalhos equivalentes. Revise título, descrição e contatos antes de publicar.
+## 📱 Responsividade
 
-## Estrutura
+O projeto foi desenvolvido para oferecer uma excelente experiência em diferentes dispositivos.
+
+- 💻 Desktop
+- 💼 Notebook
+- 📱 Tablet
+- 📲 Smartphone
+
+---
+
+## 📂 Estrutura
 
 ```text
-index.html              Página principal
-blog/                   Guias individuais
-assets/css/styles.css   Estilos e variáveis
-assets/js/              Configuração, funções e interações
-assets/images/          Imagens e ícone
-assets/fonts/           Fontes locais e licenças
-tests/                  Testes automatizados
-server.cjs              Servidor local
-build.cjs               Geração dos arquivos públicos
+Tattoo-Switowsky/
+│
+├── blog/
+│   ├── cuidados-pos-tatuagem.html
+│   ├── como-escolher-estilo-tatuagem.html
+│   └── preparacao-para-tatuagem.html
+│
+├── css/
+│   └── style.css
+│
+├── image/
+│   ├── preview.png
+│   ├── slide1.jpg
+│   ├── slide2.jpg
+│   ├── model.jpg
+│   ├── QE1Sly.jpg
+│   ├── work-1.jpg
+│   ├── work-2.jpg
+│   ├── work-3.jpg
+│   ├── work-4.jpg
+│   ├── work-5.jpg
+│   └── work-6.jpg
+│
+├── index.html
+└── README.md
 ```
+
+---
+
+## 🎯 Objetivos do Projeto
+
+Este projeto teve como objetivo praticar e aprimorar conhecimentos em desenvolvimento front-end, incluindo:
+
+- HTML semântico
+- CSS moderno
+- Flexbox
+- CSS Grid
+- Responsividade
+- Organização de código
+- Acessibilidade
+- SEO
+- Estruturação de projetos front-end
+
+---
+
+## 👨‍💻 Autor
+
+### Wilhan Mac'Arthur
+
+Desenvolvedor Front-end e fundador da **Wilith Agency**, especializado na criação de websites modernos, landing pages, portfólios profissionais e soluções para empresas.
+
+### 🌐 Links
+
+- **Portfólio:** https://wilithagency.netlify.app/
+- **GitHub:** https://github.com/shippc
+- **LinkedIn:** https://www.linkedin.com/in/wilhanmacarthur/
+
+---
+
+⭐ Se este projeto foi útil ou serviu de inspiração, considere deixar uma estrela no repositório.
