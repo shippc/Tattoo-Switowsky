@@ -62,68 +62,270 @@
     <!--==================== MAIN ====================-->
     <main>
       <!--==================== WORKS ====================-->
-      <section class="works section" id="works">
+      <section class="works section" id="works" aria-labelledby="works-title">
         <div class="container">
+          <!-- Cabeçalho -->
           <div class="section-header">
-            <p class="section-subtitle">Portfólio</p>
-            <h2 class="section-title">Trabalhos recentes</h2>
+            <p class="section-subtitle">Galeria</p>
+
+            <h2 class="section-title" id="works-title">Estilos de tatuagem</h2>
+
             <p class="section-description">
-              Conheça alguns dos trabalhos desenvolvidos pelo Studio Tattoo
-              Switowsky.
+              Explore referências de estilos e composições em diferentes regiões
+              do corpo.
             </p>
           </div>
+
+          <!-- Filtros -->
+          <div class="works-toolbar">
+            <div
+              class="works-filters"
+              role="group"
+              aria-label="Filtrar por estilo"
+              hidden
+            >
+              <button
+                class="work-filter"
+                type="button"
+                data-filter="all"
+                aria-pressed="true"
+              >
+                Todos
+              </button>
+
+              <button
+                class="work-filter"
+                type="button"
+                data-filter="black-grey"
+                aria-pressed="false"
+              >
+                Black &amp; Grey
+              </button>
+
+              <button
+                class="work-filter"
+                type="button"
+                data-filter="ornamental"
+                aria-pressed="false"
+              >
+                Ornamental
+              </button>
+
+              <button
+                class="work-filter"
+                type="button"
+                data-filter="fine-line"
+                aria-pressed="false"
+              >
+                Fine Line
+              </button>
+            </div>
+
+            <p class="works-status" aria-live="polite">6 referências</p>
+          </div>
+
+          <!-- Galeria -->
           <div class="works-grid">
-            <article class="work-card">
+            <!-- Trabalho 01 -->
+            <article class="work-card" data-style="black-grey">
               <a
-                href="image/work-1.jpg"
+                href="image/works/carpa-panturrilha.jpg"
                 class="work-link"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Visualizar tatuagem artística em tamanho maior"
+                aria-label="Ampliar referência Carpa japonesa"
               >
                 <img
-                  src="image/work-1.jpg"
-                  alt="Tatuagem artística realizada pelo Studio Tattoo Switowsky"
+                  src="image/works/carpa-panturrilha.jpg"
+                  alt="Tatuagem de carpa japonesa na panturrilha"
                   class="work-image"
                   loading="lazy"
                 />
+
+                <span class="work-zoom" aria-hidden="true">+</span>
               </a>
+
+              <div class="work-content">
+                <p class="work-style">Black &amp; Grey</p>
+                <h3 class="work-title">Carpa japonesa</h3>
+                <p class="work-location">Panturrilha</p>
+              </div>
             </article>
-            <article class="work-card">
+
+            <!-- Trabalho 02 -->
+            <article class="work-card" data-style="ornamental">
               <a
-                href="image/work-2.jpg"
+                href="image/works/sol-costas.jpg"
                 class="work-link"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Visualizar segunda tatuagem em tamanho maior"
+                aria-label="Ampliar referência Sol ornamental"
               >
                 <img
-                  src="image/work-2.jpg"
-                  alt="Tatuagem em preto e cinza feita pelo Studio Tattoo Switowsky"
+                  src="image/works/sol-costas.jpg"
+                  alt="Tatuagem de sol ornamental no ombro"
                   class="work-image"
                   loading="lazy"
                 />
+
+                <span class="work-zoom" aria-hidden="true">+</span>
               </a>
+
+              <div class="work-content">
+                <p class="work-style">Ornamental</p>
+                <h3 class="work-title">Sol ornamental</h3>
+                <p class="work-location">Ombro</p>
+              </div>
             </article>
-            <article class="work-card">
+
+            <!-- Trabalho 03 -->
+            <article class="work-card" data-style="fine-line">
               <a
-                href="image/work-3.jpg"
+                href="image/works/botanica-mao.jpg"
                 class="work-link"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Visualizar terceira tatuagem em tamanho maior"
+                aria-label="Ampliar referência Botânica"
               >
                 <img
-                  src="image/work-3.jpg"
-                  alt="Tatuagem personalizada criada pelo Studio Tattoo Switowsky"
+                  src="image/works/botanica-mao.jpg"
+                  alt="Tatuagem botânica de traços finos na mão"
                   class="work-image"
                   loading="lazy"
                 />
+
+                <span class="work-zoom" aria-hidden="true">+</span>
               </a>
+
+              <div class="work-content">
+                <p class="work-style">Fine Line</p>
+                <h3 class="work-title">Botânica</h3>
+                <p class="work-location">Mão</p>
+              </div>
+            </article>
+
+            <!-- Trabalho 04 -->
+            <article class="work-card" data-style="fine-line">
+              <a
+                href="image/works/ondas-tornozelo.jpg"
+                class="work-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ampliar referência Ondas"
+              >
+                <img
+                  src="image/works/ondas-tornozelo.jpg"
+                  alt="Tatuagem de ondas e lua no tornozelo"
+                  class="work-image"
+                  loading="lazy"
+                />
+
+                <span class="work-zoom" aria-hidden="true">+</span>
+              </a>
+
+              <div class="work-content">
+                <p class="work-style">Fine Line</p>
+                <h3 class="work-title">Ondas e lua</h3>
+                <p class="work-location">Tornozelo</p>
+              </div>
+            </article>
+
+            <!-- Trabalho 05 -->
+            <article class="work-card" data-style="ornamental">
+              <a
+                href="image/works/geometria-nuca.jpg"
+                class="work-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ampliar referência Geometria"
+              >
+                <img
+                  src="image/works/geometria-nuca.jpg"
+                  alt="Tatuagem geométrica ornamental na nuca"
+                  class="work-image"
+                  loading="lazy"
+                />
+
+                <span class="work-zoom" aria-hidden="true">+</span>
+              </a>
+
+              <div class="work-content">
+                <p class="work-style">Ornamental</p>
+                <h3 class="work-title">Geometria</h3>
+                <p class="work-location">Nuca</p>
+              </div>
+            </article>
+
+            <!-- Trabalho 06 -->
+            <article class="work-card" data-style="black-grey">
+              <a
+                href="image/works/corvo-braco.jpg"
+                class="work-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ampliar referência Corvo"
+              >
+                <img
+                  src="image/works/corvo-braco.jpg"
+                  alt="Tatuagem de corvo em preto e cinza no braço"
+                  class="work-image"
+                  loading="lazy"
+                />
+
+                <span class="work-zoom" aria-hidden="true">+</span>
+              </a>
+
+              <div class="work-content">
+                <p class="work-style">Black &amp; Grey</p>
+                <h3 class="work-title">Corvo</h3>
+                <p class="work-location">Braço</p>
+              </div>
             </article>
           </div>
         </div>
+
+        <!-- Janela de ampliação -->
+        <dialog class="works-dialog" aria-labelledby="works-dialog-title">
+          <button
+            class="works-dialog-close"
+            type="button"
+            aria-label="Fechar ampliação"
+          >
+            ×
+          </button>
+
+          <img class="works-dialog-image" alt="" />
+
+          <div class="works-dialog-content">
+            <p class="work-style works-dialog-style"></p>
+
+            <h3 class="work-title" id="works-dialog-title"></h3>
+
+            <p class="work-location works-dialog-location"></p>
+
+            <div class="works-dialog-controls">
+              <button
+                class="works-dialog-prev"
+                type="button"
+                aria-label="Imagem anterior"
+              >
+                ←
+              </button>
+
+              <span class="works-dialog-count" aria-live="polite"></span>
+
+              <button
+                class="works-dialog-next"
+                type="button"
+                aria-label="Próxima imagem"
+              >
+                →
+              </button>
+            </div>
+          </div>
+        </dialog>
       </section>
+
       <!--==================== BLOG ====================-->
       <section class="blog section" id="blog">
         <div class="container">
