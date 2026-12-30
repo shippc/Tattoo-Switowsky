@@ -1,43 +1,38 @@
 # 🎨 Tattoo Switowsky
 
-Website responsivo para um estúdio de tatuagem, desenvolvido como parte do meu portfólio de front-end. O projeto reúne uma apresentação do estúdio, galeria de referências, blog, vitrine de produtos e área de contato.
+Website responsivo para um estúdio de tatuagem, desenvolvido com HTML e CSS como parte do meu portfólio de front-end.
+
+O projeto reúne uma apresentação do estúdio, galeria de referências, blog, coleção artística e contato. A interface utiliza fundos escuros, tipografia editorial e detalhes em tons quentes.
 
 ![Preview do Tattoo Switowsky](image/preview.png)
-
-O site começou durante meus estudos de HTML e CSS. Na refatoração, revisei a estrutura semântica, os estilos e a apresentação da galeria e do blog.
-
----
 
 ## 🌐 Demonstração
 
 [Acessar o Tattoo Switowsky](https://studioswitowsky-shippc.netlify.app/)
 
----
-
 ## ✨ Funcionalidades
 
-- **Página inicial** — apresentação visual do estúdio com navegação entre seções.
-- **Galeria** — cards de referências de tatuagem organizados em uma grade responsiva.
-- **Visualização de imagens** — links para abrir as imagens da galeria.
-- **Blog** — cards com categoria, data, descrição e links para páginas individuais.
-- **Vitrine de produtos** — apresentação dos produtos do estúdio.
-- **Contato** — seção com informações e opções de contato.
+- **Página inicial** — apresentação do estúdio com destaque visual e navegação entre seções.
+- **Galeria** — referências de tatuagem em uma grade responsiva, com links para abrir as imagens.
+- **Blog** — cards com categoria, data, descrição e links para artigos individuais.
+- **Coleção artística** — referências de estilos e projetos de tatuagem com opções de consulta pelo WhatsApp.
+- **Contato** — acesso à área de contato do estúdio.
 - **Responsividade** — layouts adaptados a celulares, tablets e desktops.
-- **Acessibilidade** — textos alternativos, foco visível e respeito à preferência de movimento reduzido.
-- **SEO básico** — estrutura semântica para as páginas.
-
----
+- **Acessibilidade** — textos alternativos, foco visível, link para pular ao conteúdo e respeito à preferência de movimento reduzido.
+- **SEO básico** — títulos, descrições e estrutura semântica.
 
 ## 🚀 Tecnologias
 
-| Tecnologia | Uso |
-| --- | --- |
-| HTML5 | Estrutura das páginas e marcação semântica |
-| CSS3 | Identidade visual, Grid, Flexbox e responsividade |
+| Tecnologia | Uso                                                          |
+| ---------- | ------------------------------------------------------------ |
+| HTML5      | Estrutura semântica das páginas                              |
+| CSS3       | Identidade visual, variáveis, Grid, Flexbox e responsividade |
 
----
+O projeto utiliza HTML e CSS, sem JavaScript.
 
 ## 📂 Estrutura do projeto
+
+A organização esperada dos arquivos é a seguinte.
 
 ```text
 Tattoo-Switowsky/
@@ -47,58 +42,81 @@ Tattoo-Switowsky/
 │   └── preparacao-para-tatuagem.html
 ├── css/
 │   └── style.css
+├── fonts/
+│   ├── display-regular.woff
+│   ├── display-italic.woff
+│   ├── body-regular.woff
+│   └── body-bold.woff
 ├── image/
 │   ├── preview.png
+│   ├── slide1.jpg
 │   ├── blog/
-│   │   └── blog-1.png
-│   └── works/
-│       ├── pexels-kevinbidwell-2183132.webp
-│       ├── pexels-minimoy-35658333.webp
-│       ├── pexels-kevinbidwell-2183131.webp
-│       ├── pexels-brett-sayles-2186980.webp
-│       ├── pexels-labskiii-12509427.webp
-│       └── pexels-bertellifotografia-12802272.webp
+│   │   ├── blog-1.png
+│   │   ├── blog-2.png
+│   │   └── blog-3.png
+│   ├── works/
+│   │   └── work-1.jpg ... work-6.jpg
+│   └── products/
+│       ├── 01-rosa-artistica.jpg
+│       ├── 02-ilustracao-nautica.jpg
+│       ├── 03-modelo-tatuado.jpg
+│       ├── 04-tatuagem-costas.jpg
+│       ├── 05-sessao-tatuagem.jpg
+│       └── 06-antebraco-tatuado.jpg
 ├── index.html
 └── README.md
 ```
 
-A árvore destaca os arquivos da galeria e do blog. As demais imagens de apoio ficam em `image/`.
-
----
+Ajuste os nomes das imagens aos caminhos utilizados no HTML. A pasta `products/` pode manter esse nome mesmo com a apresentação da coleção artística.
 
 ## 🖥️ Como executar
 
 1. Baixe ou clone o repositório.
 2. Abra `index.html` no navegador.
 
-Também é possível usar a extensão Live Server no VS Code para recarregar a página durante o desenvolvimento.
+Também é possível usar a extensão Live Server no VS Code durante o desenvolvimento.
 
-O HTML principal referencia o CSS assim
+Na página principal, o CSS é carregado com
 
 ```html
 <link rel="stylesheet" href="css/style.css" />
 ```
 
-Nas páginas dentro de `blog/`, o caminho do CSS é `../css/style.css`.
+Nas páginas dentro de `blog/`, use `../css/style.css`.
 
----
+## 🎨 Organização do CSS
 
-## 📝 Blog e galeria
+O projeto utiliza um único arquivo `style.css`, separado por comentários que identificam cada seção.
 
-O blog organiza artigos sobre cuidados após a tatuagem, escolha de estilos e preparação para uma sessão. Cada card aponta para um arquivo HTML em `blog/`.
+- Variáveis globais de cores, fontes, espaçamentos e transições
+- Reset e estilos compartilhados
+- Navegação e Hero
+- Botões e links
+- Galeria e blog
+- Artigos e coleção artística
+- Contato e rodapé
+- Acessibilidade global
+- Responsividade ao final do arquivo
 
-As imagens da galeria são referências visuais. Para divulgar trabalhos próprios de um estúdio, utilize fotografias autorizadas dos trabalhos reais.
+## 🖋️ Tipografia
 
----
+A identidade visual utiliza Cormorant Garamond nos títulos e Manrope nos textos, com arquivos locais na pasta `fonts/`.
+
+## 📝 Conteúdo e imagens
+
+O blog reúne orientações sobre cuidados após a tatuagem, escolha de estilos e preparação para sessões.
+
+A coleção artística apresenta referências florais, náuticas, ornamentais, lettering e registros de sessões. Os links de consulta direcionam para o WhatsApp.
+
+Antes de publicar, substitua o número de WhatsApp de exemplo pelo contato real do estúdio. Utilize imagens com autorização de uso e em resolução adequada. Referências visuais não representam necessariamente trabalhos realizados pelo estúdio.
 
 ## 🎯 Objetivos de aprendizado
 
 - Estruturar páginas com HTML semântico.
 - Criar layouts responsivos com CSS Grid e Flexbox.
-- Organizar os estilos CSS por seção.
+- Organizar estilos e reutilizar variáveis CSS.
 - Melhorar a navegação e a acessibilidade.
-
----
+- Aplicar uma identidade visual consistente entre as páginas.
 
 ## 👨‍💻 Autor
 
