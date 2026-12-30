@@ -15,6 +15,7 @@
   </head>
 
   <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
     <!--==================== HEADER / HOME ====================-->
     <header class="hero" id="home">
       <nav class="navbar container" aria-label="Navegação principal">
@@ -43,17 +44,27 @@
       </nav>
       <div class="hero-container container">
         <div class="hero-content">
-          <p class="hero-subtitle">Uma boa tatuagem é...</p>
+          <p class="hero-subtitle">Studio Tattoo Switowsky</p>
+
           <h1 class="hero-title">
-            Uma extensão da sua personalidade e do seu estado de espírito
+            Tatuagem autoral.
+            <em>Expressão pessoal.</em>
           </h1>
-          <a href="#contact" class="hero-button"> Agendar horário </a>
+
+          <p class="hero-description">
+            Conheça nossos trabalhos e agende sua próxima tatuagem.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="hero-button">Agendar horário</a>
+            <a href="#works" class="hero-link">Ver trabalhos</a>
+          </div>
         </div>
       </div>
     </header>
     <!--==================== MAIN ====================-->
-    <main>
-      <!--==================== WORKS ====================-->
+    <main id="conteudo">
+      <!--==================== GALERIA ====================-->
       <section class="works section" id="works" aria-labelledby="works-title">
         <div class="container">
           <!-- Cabeçalho -->
@@ -63,59 +74,6 @@
             <p class="section-description">
               Explore composições japonesas, detalhes ornamentais e registros de
               sessões de tatuagem.
-            </p>
-          </div>
-          <!-- Filtros -->
-          <div class="works-toolbar">
-            <div
-              class="works-filters"
-              role="group"
-              aria-label="Filtrar galeria por categoria"
-              hidden
-            >
-              <button
-                class="work-filter"
-                type="button"
-                data-filter="all"
-                aria-pressed="true"
-              >
-                Todos
-              </button>
-              <button
-                class="work-filter"
-                type="button"
-                data-filter="japones"
-                aria-pressed="false"
-              >
-                Japonês
-              </button>
-              <button
-                class="work-filter"
-                type="button"
-                data-filter="ornamental"
-                aria-pressed="false"
-              >
-                Ornamental
-              </button>
-              <button
-                class="work-filter"
-                type="button"
-                data-filter="fine-line"
-                aria-pressed="false"
-              >
-                Fine Line
-              </button>
-              <button
-                class="work-filter"
-                type="button"
-                data-filter="sessao"
-                aria-pressed="false"
-              >
-                Sessões
-              </button>
-            </div>
-            <p class="works-status" aria-live="polite" aria-atomic="true">
-              6 referências
             </p>
           </div>
           <!-- Galeria -->
@@ -273,39 +231,6 @@
             </article>
           </div>
         </div>
-        <!-- Modal de ampliação -->
-        <dialog class="works-dialog" aria-labelledby="works-dialog-title">
-          <button
-            class="works-dialog-close"
-            type="button"
-            aria-label="Fechar ampliação"
-          >
-            ×
-          </button>
-          <img class="works-dialog-image" alt="" />
-          <div class="works-dialog-content">
-            <p class="work-style" id="works-dialog-style"></p>
-            <h3 class="work-title" id="works-dialog-title"></h3>
-            <p class="work-location" id="works-dialog-location"></p>
-            <div class="works-dialog-controls">
-              <button
-                class="works-dialog-prev"
-                type="button"
-                aria-label="Imagem anterior"
-              >
-                ←
-              </button>
-              <span class="works-dialog-count" aria-live="polite"></span>
-              <button
-                class="works-dialog-next"
-                type="button"
-                aria-label="Próxima imagem"
-              >
-                →
-              </button>
-            </div>
-          </div>
-        </dialog>
       </section>
       <!--==================== BLOG ====================-->
       <section class="blog section" id="blog" aria-labelledby="blog-title">
@@ -451,12 +376,12 @@
           </div>
         </div>
       </section>
-      <!--==================== SHOP ====================-->
-      <section class="shop section" id="shop">
+      <!--==================== LOJA ====================-->
+      <section class="shop section" id="shop" aria-labelledby="shop-title">
         <div class="container">
           <div class="section-header">
             <p class="section-subtitle">Produtos exclusivos</p>
-            <h2 class="section-title">Loja Switowsky</h2>
+            <h2 class="section-title" id="shop-title">Loja Switowsky</h2>
             <p class="section-description">
               Arte, estilo e identidade em produtos exclusivos inspirados no
               universo da tatuagem.
@@ -468,7 +393,7 @@
               <div class="product-image-container">
                 <img
                   src="image/work-1.jpg"
-                  alt="Pôster artístico floral do Studio Tattoo Switowsky"
+                  alt="Referência visual para o pôster floral Switowsky"
                   class="product-image"
                   loading="lazy"
                 />
@@ -503,7 +428,7 @@
               <div class="product-image-container">
                 <img
                   src="image/work-5.jpg"
-                  alt="Pôster artístico de caveira e flores do Studio Tattoo Switowsky"
+                  alt="Referência visual para o pôster Skull &amp; Flowers"
                   class="product-image"
                   loading="lazy"
                 />
@@ -512,7 +437,7 @@
               </div>
               <div class="product-content">
                 <p class="product-category">Arte impressa</p>
-                <h3 class="product-title">Pôster Skull & Flowers</h3>
+                <h3 class="product-title">Pôster Skull &amp; Flowers</h3>
                 <p class="product-description">
                   Ilustração detalhada em preto e branco com caveira, flores e
                   elementos ornamentais.
@@ -681,13 +606,19 @@
           </div>
         </div>
       </section>
-      <!--==================== CONTACT ====================-->
-      <section class="contact section" id="contact">
+      <!--==================== CONTATO ====================-->
+      <section
+        class="contact section"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
         <div class="contact-container container">
           <div>
             <p class="section-subtitle">Entre em contato</p>
 
-            <h2 class="section-title">Vamos criar sua próxima tatuagem?</h2>
+            <h2 class="section-title" id="contact-title">
+              Vamos criar sua próxima tatuagem?
+            </h2>
           </div>
 
           <a href="tel:+123456789" class="contact-button">
@@ -696,7 +627,7 @@
         </div>
       </section>
     </main>
-    <!--==================== FOOTER ====================-->
+    <!--==================== RODAPÉ ====================-->
     <footer class="footer">
       <div class="footer-container container">
         <p class="footer-copy">
